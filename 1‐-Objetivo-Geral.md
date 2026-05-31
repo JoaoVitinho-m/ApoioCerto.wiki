@@ -1,0 +1,1 @@
+Bom o principal objetivo do ApoioCerto é facilitar o agendamento, o acompanhamento e a gestão de serviços prestados por cuidadores particulares, conectando profissionais qualificados a famílias que necessitam de assistência domiciliar.
