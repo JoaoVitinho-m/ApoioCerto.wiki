@@ -1,7 +1,11 @@
-1. US01: Como familiar responsável, quero buscar cuidadores filtrando por especialidade, para encontrar o profissional mais adequado para a condição do meu idoso.
+Duas historias de usuário com dois objetivos em cada:
 
-2. US02: Como cuidador, quero iniciar um plantão digital no sistema, para que a família saiba o horário exato que cheguei à residência.
+[US01] - Módulo de Busca Filtrada: Como usuário com perfil Familiar, quero pesquisar a base de profissionais utilizando filtros de especialidade clínica, para localizar um cuidador adequadamente capacitado para o quadro de saúde do paciente.
 
-3. US03: Como cuidador, quero registrar as medicações administradas no diário digital, para manter o histórico de saúde atualizado.
+[US02] - Alocação de Turno: Como usuário com perfil Familiar, quero selecionar um bloco de horários disponível no calendário do Cuidador, para consolidar a reserva do atendimento de forma autônoma.
 
-4. US04: Como cuidador, quero registrar todas as atividades feitas no dia, para que a família sempre esteja ciente do historico do paciente.
+Épico 2: Acompanhamento da Rotina Domiciliar
+
+[US03] - Check-in Operacional: Como prestador de serviço (Cuidador), quero acionar a funcionalidade de "Iniciar Turno", para que o sistema registre minha chegada e notifique os responsáveis em tempo real.
+
+[US04] - Registro Clínico: Como prestador de serviço, quero inserir dados em campos de texto destinados à medicação e alimentação, para compor o prontuário histórico do assistido.
