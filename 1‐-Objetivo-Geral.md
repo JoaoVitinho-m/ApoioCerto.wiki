@@ -1,1 +1,3 @@
-Bom o principal objetivo do ApoioCerto é facilitar o agendamento, o acompanhamento e a gestão de serviços prestados por cuidadores particulares, conectando profissionais qualificados a famílias que necessitam de assistência domiciliar.
+O projeto ApoioCerto tem como objetivo central de desenvolver e garantir a qualidade de uma plataforma web dedicada ao agendamento e monitoramento de cuidadores particulares para pacientes convalescentes e idosos.
+
+O escopo que defini não se limita à entrega de um sistema de reservas, mas atua como um prontuário digital de rotina. Dessa forma, o objetivo principal desta documentação é demonstrar a aplicação de metodologias ágeis e a validação rigorosa das funcionalidades através de testes de software automatizados. O intuito é assegurar que a arquitetura idealizada proteja dados sensíveis de saúde e mitigue os riscos operacionais inerentes à prestação de serviços de cuidado domiciliar.
